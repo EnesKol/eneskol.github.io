@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enes Kol | Yazılım ve Üretim</title>
+<meta name="description" content="Enes Kol’un sürüş takibi, internet kullanımı ve CNC lazer kesim üzerine çalışmaları.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f4fd1'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3EEK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<nav aria-label="Sayfa menüsü">
+  <div class="wrap">
+    <a class="name" href="#top">Enes Kol</a>
+    <ul>
+      <li><a href="#projeler">Projeler</a></li>
+      <li><a href="#hakkimda">Hakkımda</a></li>
+      <li><a href="#beceriler">Beceriler</a></li>
+      <li><a href="#baglantilar">Bağlantılar</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Enes Kol</h1>
+      <p class="who">Bilgisayar Mühendisliği öğrencisi</p>
+      <p class="lead">Sürüşlerimi ve internet kullanımımı takip etmek için web uygulamaları geliştiriyorum. Atölyede de CNC lazer kesim için parçalar çiziyorum.</p>
+      <div class="btns">
+        <a class="btn main" href="#projeler">Projelerime bak</a>
+        <a class="btn alt" href="https://github.com/EnesKol">GitHub profilim</a>
+      </div>
+    </div>
+
+    <svg class="draw" viewBox="0 0 560 400" role="img" aria-label="Delikli bir metal parçanın temsili teknik çizimi">
+      <g fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M70 80 H330 Q360 80 360 110 V170 H450 Q480 170 480 200 V270 Q480 300 450 300 H100 Q70 300 70 270 Z"/>
+        <circle cx="130" cy="140" r="22"/><circle cx="130" cy="240" r="22"/>
+        <circle cx="300" cy="140" r="14"/><circle cx="420" cy="235" r="14"/>
+        <rect x="190" y="200" width="150" height="56" rx="28"/>
+        <path class="cut" stroke-width="3.5" d="M70 80 H330 Q360 80 360 110 V170 H450 Q480 170 480 200 V270 Q480 300 450 300 H100 Q70 300 70 270 Z"/>
+      </g>
+      <g stroke="currentColor" stroke-width="1" opacity=".75" fill="currentColor" font-size="13">
+        <path d="M70 50 V70 M480 50 V160 M70 58 H480" fill="none"/>
+        <path d="M70 58 l9 -4 v8 z M480 58 l-9 -4 v8 z" stroke="none"/>
+        <text x="275" y="50" text-anchor="middle" stroke="none">410</text>
+        <path d="M30 80 H62 M30 300 H62 M38 80 V300" fill="none"/>
+        <path d="M38 80 l-4 9 h8 z M38 300 l-4 -9 h8 z" stroke="none"/>
+        <text x="24" y="195" text-anchor="middle" stroke="none" transform="rotate(-90 24 195)">220</text>
+        <path d="M100 140 H160 M130 110 V170 M270 140 H330 M300 120 V160" fill="none" stroke-dasharray="6 4"/>
+        <text x="158" y="128" stroke="none">Ø44</text>
+        <text x="320" y="128" stroke="none">Ø28</text>
+        <text x="265" y="282" text-anchor="middle" stroke="none">R28 kanal</text>
+      </g>
+      <g fill="currentColor">
+        <rect x="300" y="322" width="240" height="64" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M300 344 H540 M420 344 V386" stroke="currentColor"/>
+        <text x="310" y="338" font-size="13" font-weight="700">EK–01</text>
+        <text x="310" y="370" font-size="12" opacity=".8">Örnek parça</text>
+        <text x="430" y="362" font-size="12" opacity=".8">2B teknik çizim</text>
+        <text x="430" y="378" font-size="12" opacity=".8">Ölçeksiz</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<main>
+<section id="projeler">
+  <div class="wrap">
+    <h2>Projeler</h2>
+    <div class="projects">
+
+      <article class="card">
+        <span class="state">Çalışan prototip</span>
+        <h3>nScooter · Sürüş takibi</h3>
+        <p>Telefonun GPS verisiyle rotamı haritada gösteren, hızımı, sürüş süremi ve mesafemi takip eden bir web uygulaması geliştiriyorum. İlk sürümü telefonda yürüyerek denedim. Şimdi aynı GPS verisinden iki farklı yöntemle mesafe hesaplayıp sonuçları karşılaştırıyorum.</p>
+        <details>
+          <summary>Örnek hesaplamayı dene</summary>
+          <p class="note">Örnek verilerle çalışır.</p>
+          <p>Yol: 6 km</p>
+          <label for="sure">Sürüş süresi: <output id="sureYazi" for="sure">20 dakika</output></label>
+          <input type="range" id="sure" min="15" max="60" step="1" value="20">
+          <p class="result">Ortalama hız: <output id="hiz" for="sure">18 km/sa</output></p>
+        </details>
+        <p class="tags"><span>Next.js</span><span>TypeScript</span><span>Leaflet</span></p>
+      </article>
+
+      <article class="card">
+        <span class="state">Çalışan prototip</span>
+        <h3>Superbox Monitor · İnternet kullanımı</h3>
+        <p>İnternet paketimin ne kadarını kullandığımı görebilmek için bir takip ekranı hazırladım. Modemden aldığım verilerle anlık hızı, toplam indirme ve yükleme miktarını ve bağlı cihazları aynı ekranda görebiliyorum.</p>
+        <details>
+          <summary>Örnek hesaplamayı dene</summary>
+          <p class="note">Örnek verilerle çalışır.</p>
+          <p>Paket: 300 GB</p>
+          <label for="kullanim">Kullanılan: <output id="kullanimYazi" for="kullanim">120 GB</output></label>
+          <input type="range" id="kullanim" min="0" max="300" step="5" value="120">
+          <p class="result">Kalan kota: <output id="kalan" for="kullanim">180 GB</output></p>
+        </details>
+        <p class="tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></p>
+      </article>
+
+      <article class="card">
+        <span class="state">Devam ediyor</span>
+        <h3>KOLSAN Metal · Ürün hazırlığı ve e-ticaret</h3>
+        <p>KOLSAN Metal için lazer kesime uygun parça çizimleri hazırlıyorum. Ürünlerin ölçü ve malzeme bilgilerini düzenliyor, web sitesi ve pazaryerleri için ürün içerikleri üzerinde çalışıyorum.</p>
+        <p class="tags"><span>Teknik çizim</span><span>CNC lazer kesim</span><span>E-ticaret</span></p>
+      </article>
+
+      <article class="card">
+        <span class="state">Analiz tamamlandı</span>
+        <h3>Öğrenci ulaşım anketi · Veri analizi</h3>
+        <p>Öğrencilerin kampüse ulaşırken yaşadıkları sorunları anlamak için bir anket hazırladım. 100’den fazla yanıtı inceleyip en sık dile getirilen sorunları ve çözüm önerilerini kısa bir sunumda topladım.</p>
+        <p class="tags"><span>Google Forms</span><span>Google Sheets</span></p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="hakkimda">
+  <div class="wrap about">
+    <h2>Hakkımda</h2>
+    <p>Bilecik Şeyh Edebali Üniversitesinde Bilgisayar Mühendisliği okuyorum. Küçükken atölyede makinelerin nasıl çalıştığını izlerdim. Şimdi bir parçayı çizerken hem nasıl üretileceğini hem de sürekli tekrarladığım işleri yazılımla nasıl kolaylaştırabileceğimi düşünüyorum.</p>
+    <p>Üniversitede bir öğrenci kulübünün yönetiminde görev alıyorum. Bir bilgi yarışması için bireysel ve takımlı turların akışını planladım.</p>
+  </div>
+</section>
+
+<section id="beceriler">
+  <div class="wrap">
+    <h2>Beceriler</h2>
+    <dl class="skills">
+      <div><dt>HTML, CSS ve JavaScript</dt><dd>Portföy sayfası ve internet kullanım ekranı</dd></div>
+      <div><dt>React, Next.js, TypeScript ve Leaflet</dt><dd>nScooter’da harita ve sürüş verileri</dd></div>
+      <div><dt>Java</dt><dd>Derslerde nesne yönelimli programlama ve dosya işlemleri</dd></div>
+      <div><dt>AutoCAD ve SolidWorks</dt><dd>Parça tasarımı ve lazer kesime uygun 2B çizim</dd></div>
+      <div><dt>GitHub Pages</dt><dd>Kişisel sitemi yayımlama</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<section class="links" id="baglantilar">
+  <div class="wrap">
+    <h2>Bağlantılar</h2>
+    <ul>
+      <li>GitHub <a href="https://github.com/EnesKol">github.com/EnesKol</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Enes Kol · HTML, CSS ve JavaScript ile hazırlandı.</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
